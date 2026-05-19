@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="hu">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Filmek</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <nav>
+      <a href="index.html">🏠 Kezdőlap</a>
+    </nav>
+
+    <div class="container">
+      <h2>🎬 Filmek</h2>
+
+      <div class="search-box">
+        <input id="search" placeholder="🔎 Keresés film cím alapján..." />
+        <select id="sort">
+          <option value="">Rendezés</option>
+          <option value="year">Év szerint</option>
+          <option value="rating">Értékelés szerint</option>
+        </select>
+      </div>
+
+      <div id="films" class="grid"></div>
+    </div>
+
+    <script src="js/films.js"></script>
+  </body>
+</html>
